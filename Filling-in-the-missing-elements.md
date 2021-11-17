@@ -32,7 +32,7 @@ A clock! On to the next item.
 
 ### Day and Date  
 
-This one is simpler. The Day and Date only updates at midnight every day. But we can force it to update if we want. If you go back to `localhost:1880` and click on the Clock tab you should see this:  
+This one is simpler. The Day and Date only updates at midnight every day. But we can force it to update if we want. If you go back to `localhost:1880` and click on the Clock flow tab you should see this:  
 
 ![image](https://user-images.githubusercontent.com/28925186/142283074-74e14d49-9121-43fc-a8b0-af96d7b307be.png)  
 
@@ -44,7 +44,15 @@ You see one of the nodes is labelled 'At midnight'. There is a button on the lef
 
 This is similar to the Day and Date. It only updates at midnight.  
 
-If you click on the Pokemon tab you'll see a node labelled 'timer'. Click on the button next to that node to trigger an update of the Pokemon of the Day.
+If you click on the Pokemon flow tab you'll see a node labelled 'timer'. Click on the button next to that node to trigger an update of the Pokemon of the Day.  
+
+### Indoor temperatures  
+
+This feature relies on temperature sensors that communicate over your WiFi network using a protocol called MQTT. You probably don't have these sensors. If you do have similar sensors in your home you can probably figure out how to modify the nodes on the Sensors flow tab. Otherwise you'll probably want to disable this flow tab. 
+
+To do this use the info menu on the right.
+
+
 
 
 
