@@ -14,7 +14,7 @@ Don't add an SSH key
 Username and Password: Leave blank    
 Credentials encryption key: open   
 
-Click on Clone Project. After it finishes loading should see something like this.  
+Click on 'Clone project'. After it finishes loading should see something like this.  
 
 ![image](https://user-images.githubusercontent.com/28925186/142251660-2e162950-d941-4801-ab6b-533563e4ae03.png)  
 
