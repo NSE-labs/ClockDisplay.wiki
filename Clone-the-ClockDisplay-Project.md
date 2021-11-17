@@ -6,11 +6,14 @@ Ok, if you didn't follow the directions you can still get this screen using the 
 
 Go ahead and click on the Clone Repository button. It will ask you for a Username and Email address. If you have an account on GitHub you should enter your GitHub username and address. If you don't have an account then you can make up a username and use whatever email you want.  
 
-The next page asks for project information. Enter these values:  
+The next page asks for project information. Enter the values below. Note that the options will change as you enter things.  
 
-Project name: ClockDisplay  
+Project name: Leave blank  
 Git repository URL: https://github.com/NSE-labs/ClockDisplay.git  
 Don't add an SSH key  
+Username and Password: Leave blank    
 Credentials encryption key: open   
+
+Click on Clone Project. You should see something like this.
 
 
