@@ -25,5 +25,8 @@ You should enter this command next to set up Node Red to automatically start whe
 
 `sudo systemctl enable nodered.service`  
 
-Now you can reboot the Pi. Once the Pi is up and running again you can open your browser and open the address `http://localhost:1880`. You should get a screen that looks like this:  
+Now you can reboot the Pi. Once the Pi is up and running again you can open your web browser and enter the address `http://localhost:1880`. You should get a screen that looks like this:  
 
+![image](https://user-images.githubusercontent.com/28925186/142242570-90c6f736-d5fc-4a42-aabc-e80ee158a93d.png)  
+
+Congratulations! You've successfully installed Node Red. Go ahead and take the tour of new features. When the tour is complete you'll get a screen welcoming you to the projects feature. Don't close that window - we'll cover that in the next step of the instructions.
