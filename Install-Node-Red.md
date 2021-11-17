@@ -11,7 +11,9 @@ Now you can enter this command:
 
 `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`  
 
-This should run the install process. It may take some time.
+This should run the install process. It will ask if you want to proceed, and if you want to load the Pi-specific nodes. Answer 'y' to both questions.  
+
+You should then get a screen that looks like this. Be patient, it takes a while to install.
 
 
 
