@@ -16,11 +16,11 @@ Credentials encryption key: open
 
 Click on 'Clone project'. After it finishes loading should see something like this.  
 
-![image](https://user-images.githubusercontent.com/28925186/142251660-2e162950-d941-4801-ab6b-533563e4ae03.png)  
+![image](https://user-images.githubusercontent.com/28925186/142264301-0f7a0576-b8a8-4862-9861-9e3fda603189.png)  
 
-As you can see we have some nodes colored pink with dashed lines around them that say 'unknown'. These represent packages we haven't loaded yet. Let's get them loaded.  
+As you can see we have some missing node types. These represent packages we haven't loaded yet. Let's get them loaded.  
 
-In the upper right area of the window you'll see some icons. The first one should be labelled 'i'. Click on that.  
+In the upper right area of the window you'll see some icons. The first one should be labelled 'i'. It's probably already selected, if not click on that.  
 
 ![image](https://user-images.githubusercontent.com/28925186/142253425-95ae1198-1136-4ef5-943d-bce2deedd283.png)  
 
