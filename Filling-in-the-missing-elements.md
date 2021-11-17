@@ -1,7 +1,17 @@
 Point your browser to `localhost:1880/ui` to see the current state of the display. You should see something like this:  
 
-![image](https://user-images.githubusercontent.com/28925186/142272046-c29ec9e1-303e-4c54-b6ea-7114b9e82846.png)  
+![image](https://user-images.githubusercontent.com/28925186/142272974-0541b508-c58b-46e3-b9bd-703363ab88c3.png) 
 
-Well, a few things are missing. The project is called ClockDisplay but there's no clock! The inside temperatures aren't displaying. There is a weather forecast but probably not for your location. And no Pokemon of the Day. 👎 
+Well, a few things are missing. The project is called ClockDisplay but there's no clock! No day and date. The inside temperatures aren't displaying. There is a weather forecast but probably not for your location. And no Pokemon of the Day. 👎  
+
+### Clock
+
+The problem with the clock is that Node Red doesn't know how to find the images to display the clock face and hands. We'll need to edit the Node Red settings file to change this.
+
+In your terminal window type this command:  
+
+`nano ~/.node-red/settings.js`  
+
+
 
 
