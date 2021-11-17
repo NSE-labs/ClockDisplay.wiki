@@ -38,6 +38,14 @@ This one is simpler. The Day and Date only updates at midnight every day. But we
 
 You see one of the nodes is labelled 'At midnight'. There is a button on the left of that node. Click on that button and that will trigger the flow to update the day and date.  
 
+![image](https://user-images.githubusercontent.com/28925186/142283730-538b099a-62bc-44f6-8a5c-9014232e6c35.png)  
+
+### Pokemon of the day  
+
+This is similar to the Day and Date. It only updates at midnight.  
+
+If you click on the Pokemon tab you'll see a node labelled 'timer'. Click on the button next to that node to trigger an update of the Pokemon of the Day.
+
 
 
  
