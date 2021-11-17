@@ -24,7 +24,13 @@ In the upper right area of the window you'll see some icons. The first one shoul
 
 ![image](https://user-images.githubusercontent.com/28925186/142253425-95ae1198-1136-4ef5-943d-bce2deedd283.png)  
 
-Look at the line that says ClockDisplay. This is your current project. Next to that you'll see a button with three dots. That's for the project information. Click on that.
+Look at the line that says ClockDisplay. This is your current project. Next to that you'll see a button with three dots. That's for the project information. Click on that. You should see this screen.  
+
+![image](https://user-images.githubusercontent.com/28925186/142254313-f0786fe1-f614-4766-bd89-5aa5c032dbfd.png)  
+
+Click on 'Dependencies' on the left.
+
+
 
 
 
