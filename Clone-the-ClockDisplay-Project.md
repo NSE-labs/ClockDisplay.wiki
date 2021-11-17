@@ -9,6 +9,8 @@ Go ahead and click on the Clone Repository button. It will ask you for a Usernam
 The next page asks for project information. Enter these values:  
 
 Project name: ClockDisplay  
-Git repository URL:  
+Git repository URL: https://github.com/NSE-labs/ClockDisplay.git 
+Don't add an SSH key 
+Credentials encryption key: open  
 
 
