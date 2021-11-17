@@ -28,9 +28,11 @@ Look at the line that says ClockDisplay. This is your current project. Next to t
 
 ![image](https://user-images.githubusercontent.com/28925186/142254313-f0786fe1-f614-4766-bd89-5aa5c032dbfd.png)  
 
-Click on 'Dependencies' on the left.
+Click on 'Dependencies' on the left.  
 
+![image](https://user-images.githubusercontent.com/28925186/142254727-5b1ae523-1ab8-44ce-b1ca-995747dc5802.png)  
 
+Now you see the missing packages. Click on 'install' next to each package.
 
 
 
