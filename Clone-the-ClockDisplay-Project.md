@@ -9,10 +9,10 @@ Go ahead and click on the Clone Repository button. It will ask you for a Usernam
 The next page asks for project information. Enter the values below. Note that the options will change as you enter things.  
 
 Project name: Leave blank  
-Git repository URL: https://github.com/NSE-labs/ClockDisplay.git  
+Git repository URL: `https://github.com/NSE-labs/ClockDisplay.git`  
 Don't add an SSH key  
 Username and Password: Leave blank    
-Credentials encryption key: open   
+Credentials encryption key: `open`  
 
 Click on 'Clone project'. After it finishes loading should see something like this.  
 
