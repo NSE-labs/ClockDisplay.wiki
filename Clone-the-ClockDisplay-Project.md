@@ -34,7 +34,17 @@ Click on 'Dependencies' on the left.
 
 Now you see the missing packages. Click on 'install' next to each package.  
 
-Now you end up with this giant mess.
+Now you end up with this giant mess.  
+
+![image](https://user-images.githubusercontent.com/28925186/142265648-5bbfd0e4-c468-4de7-b2ac-4c21832c2f87.png)  
+
+Don't panic! We need to restart Node Red. You can do that with this command.  
+
+`sudo systemctl restart nodered.service`  
+
+Now refresh your browser. You should see this.
+
+
 
 
 
