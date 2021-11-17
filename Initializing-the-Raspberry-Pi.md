@@ -7,4 +7,6 @@ I suggest you follow the instructions [here](https://projects.raspberrypi.org/en
 Once you have the operating system up and running, you can make sure you have all the latest updates by opening a terminal window and entering these two commands in this order:  
 
 `sudo apt update`  
-`sudo apt upgrade`
+`sudo apt upgrade`  
+
+Once those have completed you can restart the pi from the menu or type `sudo reboot` in the terminal window.
