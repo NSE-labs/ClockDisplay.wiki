@@ -54,7 +54,9 @@ To do this use the info menu on the right.
 
 ![image](https://user-images.githubusercontent.com/28925186/142285645-5e5d44a7-88f5-4165-9d6f-38946e597533.png)  
 
-That's it! You should now have a display that looks something like this:
+That's it! You should now have a display that looks something like this:  
+
+![image](https://user-images.githubusercontent.com/28925186/142285983-a95186c0-b133-41d0-8f59-f8c9d67bcaf0.png)
 
 
 
