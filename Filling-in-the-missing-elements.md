@@ -28,7 +28,13 @@ After a few seconds if you refresh your browser you should see something more li
 
 ![image](https://user-images.githubusercontent.com/28925186/142279316-a665e167-cadb-4ad7-ba51-365b6c645eaa.png)  
 
-A clock! On to the next item.
+A clock! On to the next item.  
+
+### Day and Date  
+
+This one is simpler. The Day and Date only updates at midnight every day. But we can force it to update if we want. If you go back to `localhost:1880` and click on the Clock tab you should see this:
+
+ 
 
 
 
