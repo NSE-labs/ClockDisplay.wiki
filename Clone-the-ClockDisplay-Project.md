@@ -14,6 +14,13 @@ Don't add an SSH key
 Username and Password: Leave blank    
 Credentials encryption key: open   
 
-Click on Clone Project. You should see something like this.
+Click on Clone Project. After it finishes loading should see something like this.  
+
+![image](https://user-images.githubusercontent.com/28925186/142251660-2e162950-d941-4801-ab6b-533563e4ae03.png)  
+
+As you can see we have some nodes colored pink with dashed lines around them that say 'unknown'. These represent packages we haven't loaded yet. Let's get them loaded.  
+
+In the upper right area of the window you'll see some icons. The first one should be labelled 'i'. Click on that.  
+
 
 
