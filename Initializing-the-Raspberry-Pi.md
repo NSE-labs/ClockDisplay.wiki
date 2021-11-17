@@ -4,9 +4,9 @@ You'll need the Raspberry Pi, a power supply, a micro SD memory card, and a vide
 
 I suggest you follow the instructions [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/0).
 
-Once you have the operating system up and running, you can make sure you have all the latest updates by opening a terminal window and entering these two commands in this order:  
+Once you have the operating system up and running you can make sure you have all the latest updates by opening a terminal window and entering these two commands in this order:  
 
 `sudo apt update`  
 `sudo apt upgrade`  
 
-Once those have completed you can restart the pi from the menu or type `sudo reboot` in the terminal window.
+When those have completed you can restart the pi from the menu or type `sudo reboot` in the terminal window.
