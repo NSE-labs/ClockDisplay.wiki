@@ -32,7 +32,11 @@ A clock! On to the next item.
 
 ### Day and Date  
 
-This one is simpler. The Day and Date only updates at midnight every day. But we can force it to update if we want. If you go back to `localhost:1880` and click on the Clock tab you should see this:
+This one is simpler. The Day and Date only updates at midnight every day. But we can force it to update if we want. If you go back to `localhost:1880` and click on the Clock tab you should see this:  
+
+![image](https://user-images.githubusercontent.com/28925186/142283074-74e14d49-9121-43fc-a8b0-af96d7b307be.png)  
+
+You see one of the nodes is labelled 'At midnight'. There is a button on the left of that node. Click on that button and that will trigger the flow to update the day and date.
 
  
 
