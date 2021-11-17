@@ -16,6 +16,18 @@ Scroll down quite a ways until you see this section:
 
 ![image](https://user-images.githubusercontent.com/28925186/142275193-f77011e7-524b-4cda-9de8-c8409ce470ed.png)
 
+Change it to look like this:
+
+![image](https://user-images.githubusercontent.com/28925186/142278123-bbeb8218-a3c8-4c25-90b2-a9b579b5c58c.png)  
+
+Hit ctrl-X and follow the steps to save the file.
+
+Now you need to restart Node red. You can use the `sudo systemctl restart nodered.service` command to do this.
+
+After a few seconds if you refresh your browser you should see something more like this:
+
+
+
 
 
 
