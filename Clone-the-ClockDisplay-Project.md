@@ -32,7 +32,11 @@ Click on 'Dependencies' on the left.
 
 ![image](https://user-images.githubusercontent.com/28925186/142254727-5b1ae523-1ab8-44ce-b1ca-995747dc5802.png)  
 
-Now you see the missing packages. Click on 'install' next to each package.
+Now you see the missing packages. Click on 'install' next to each package.  
+
+Now you end up with this giant mess.
+
+
 
 
 
