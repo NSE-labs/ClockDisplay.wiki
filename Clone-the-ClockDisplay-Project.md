@@ -42,7 +42,11 @@ Don't panic! We need to restart Node Red. You can do that with this command.
 
 `sudo systemctl restart nodered.service`  
 
-Now refresh your browser. You should see this.
+Now refresh your browser. You should see this.  
+
+![image](https://user-images.githubusercontent.com/28925186/142266505-0fe60cf5-95ed-467f-b2bf-ff496a36d2c2.png)  
+
+Congratulations! You now have a copy of the ClockDisplay project running on your Pi. Let's go on to the next step.
 
 
 
