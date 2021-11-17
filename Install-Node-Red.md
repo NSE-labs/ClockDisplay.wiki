@@ -15,5 +15,6 @@ This should run the install process. It will ask if you want to proceed, and if 
 
 You should then get a screen that looks like this. Be patient, it takes a while to install.
 
-![image](https://user-images.githubusercontent.com/28925186/142238177-749893e0-7a44-450e-b745-254058ada2f3.png)
+![image](https://user-images.githubusercontent.com/28925186/142238177-749893e0-7a44-450e-b745-254058ada2f3.png)  
 
+Now you can run the command `node-red admin init` and answer the questions as you see below.
