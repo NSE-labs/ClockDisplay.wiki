@@ -4,7 +4,14 @@ First let's make sure we have the necessary tools installed. Open a terminal win
 
 `sudo apt install build-essential git curl`  
 
-Chances are these will already be installed and you'll get something that looks like this.
+Chances are these will already be installed and you'll get something that looks like this.  
+![image](https://user-images.githubusercontent.com/28925186/142235767-0542b93a-c4fd-4c6a-add8-fbbaeb324c0b.png)  
+
+Now you can enter this command:  
+
+`bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`  
+
+This should run the install process. It may take some time.
 
 
 
