@@ -10,7 +10,11 @@ The problem with the clock is that Node Red doesn't know how to find the images 
 
 In your terminal window type this command:  
 
-`nano ~/.node-red/settings.js`  
+`nano ~/.node-red/settings.js` 
+
+Scroll down quite a ways until you see this section: 
+
+![image](https://user-images.githubusercontent.com/28925186/142275193-f77011e7-524b-4cda-9de8-c8409ce470ed.png)
 
 
 
