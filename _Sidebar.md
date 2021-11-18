@@ -6,4 +6,4 @@
 5. [Fill in the missing elements](https://github.com/NSE-labs/ClockDisplay/wiki/Filling-in-the-missing-elements)
 6. [Localize the weather to your location](https://github.com/NSE-labs/ClockDisplay/wiki/Localizing-the-weather-to-your-area)
 7. [Adjust for display resolution](https://github.com/NSE-labs/ClockDisplay/wiki/Adjusting-for-your-display-resolution)
-8. [Set the pi to kiosk mode](https://github.com/NSE-labs/ClockDisplay/wiki/Kiosk-mode)
+8. [Set the Pi to kiosk mode](https://github.com/NSE-labs/ClockDisplay/wiki/Kiosk-mode)
