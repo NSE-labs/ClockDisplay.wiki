@@ -47,7 +47,7 @@ You should now see your local observations on the dashboard. But the forecast is
 ### Forecast
 Now lets go to the 'Weather forecast' flow tab in Node Red.
 
-If you double-click on the tab labelled 'Get forecast' you'll see it contains the Command  
+If you double-click on the node labelled 'Get forecast' you'll see it contains the Command  
 
 `curl -X GET "https://api.weather.gov/gridpoints/MKX/37,52/forecast?units=us" -H  "accept: application/geo+json"`  
 
