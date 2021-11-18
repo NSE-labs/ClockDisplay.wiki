@@ -61,7 +61,7 @@ For example, Minneapolis airport has a latitude and longitude of 44.883148222968
 
 `https://api.weather.gov/points/44.8831,-93.2177`
 
-We get a screen with a whole lot of information. Scroll down to the Properties section and look for the values for gridID, gridX, and gridY. In our example these are:  
+When we enter this in our browser we get a screen with a whole lot of information. Scroll down to the Properties section and look for the values for gridID, gridX, and gridY. In our example these are:  
 
 gridID:   "MPX"  
 gridX:    109  
