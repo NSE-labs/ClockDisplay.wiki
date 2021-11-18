@@ -26,9 +26,25 @@ Under Properties you'll see a Command item that contains the command
  
 Simply change the KMSN in this command to your local station, in this case KMSP. So the command would now be:  
 
- `curl -X GET "https://api.weather.gov/stations/KMSP/observations/latest" -H  "accept: application/geo+json"`  
+ `curl -X GET "https://api.weather.gov/stations/KMSP/observations/latest" -H  "accept: application/geo+json"` 
 
+Once you have changed the command click on 'Done'. 
 
+You'll notice that node now has a blue dot in the upper right. That indicates the node has changed but hasn't yet been deployed.  
+
+Now double-click on the text UI node labelled 'Observation time'.  
+
+In the Label property you'll see `<font size="5">Madison</font>`. Change this to your location, in this case:  
+
+`<font size="5">Minneapolis</font>`
+
+Click on 'Done'.
+
+Now you can click on 'Deploy' in the upper right.
+
+You should now see your local observations on the dashboard. But the forecast is still for the wrong location. Let's do that next.
+
+### Forecast
 
 
 
