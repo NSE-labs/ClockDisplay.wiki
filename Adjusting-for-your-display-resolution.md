@@ -4,5 +4,10 @@ If you are lucky enough to have a 1080p monitor then the display should fit with
 
 There is no magic formula for fixing this. You'll have to try things using the Node Red UI Dashboard editor.
 
-You can open the dashboard editor by using the pulldown in the upper right of the screen:
+You can open the dashboard editor by using the pulldown in the upper right of the screen:  
+
+![image](https://user-images.githubusercontent.com/28925186/142463715-02fc153e-101b-47d8-8838-cacc675f5ef5.png)  
+
+Select Dashboard and you'll see this.
+
 
