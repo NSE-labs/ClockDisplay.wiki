@@ -10,4 +10,6 @@ You can open the dashboard editor by using the pulldown in the upper right of th
 
 Select Dashboard and you'll see this.
 
+![image](https://user-images.githubusercontent.com/28925186/142464108-0d680035-f1be-423d-85e7-fbc62da82f35.png)  
+
 
