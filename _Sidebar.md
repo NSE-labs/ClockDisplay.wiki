@@ -5,3 +5,4 @@
 4. [Clone the ClockDisplay project](https://github.com/NSE-labs/ClockDisplay/wiki/Clone-the-ClockDisplay-Project)
 5. [Fill in the missing elements](https://github.com/NSE-labs/ClockDisplay/wiki/Filling-in-the-missing-elements)
 6. [Localize the weather to your location](https://github.com/NSE-labs/ClockDisplay/wiki/Localizing-the-weather-to-your-area)
+7. [Adjusting for display resolution](https://github.com/NSE-labs/ClockDisplay/wiki/Adjusting-for-your-display-resolution)
