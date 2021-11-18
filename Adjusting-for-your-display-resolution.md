@@ -1,1 +1,8 @@
-.
+In order to see what your display will look like, point your browser to localhost:1880/ui and set the browser to fullscreen mode.
+
+If you are lucky enough to have a 1080p monitor then the display should fit within the display window. If you have a smaller resolution Node Red will try to fit the four areas on the screen, but it might not look the way you want or you may have to scroll down to see some items. Ideally you'll want everything to show without needing to scroll.
+
+There is no magic formula for fixing this. You'll have to try things using the Node Red UI Dashboard editor.
+
+You can open the dashboard editor by using the pulldown in the upper right of the screen:
+
