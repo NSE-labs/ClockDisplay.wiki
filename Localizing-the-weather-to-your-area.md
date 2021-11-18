@@ -6,7 +6,12 @@ The first step is to locate your closest weather observation station. Go to the 
 
 ![image](https://user-images.githubusercontent.com/28925186/142437688-3b5d32fb-8ca3-4858-9002-f24ee9bf1019.png)
 
-Click on 'Go' and you'll see a page like this.
+Click on 'Go' and you'll see a page like this.  
+
+![image](https://user-images.githubusercontent.com/28925186/142438477-d26f46d5-db35-4965-8be5-857e6ddb00a2.png)  
+
+Look at this section:
+
 
 
 
