@@ -86,4 +86,26 @@ Click 'Done' and then 'Deploy'.
 Now your dashboard should show the correct forecast and observations for your location. But the alerts are still wrong. Let's fix that.
 
 ### Alerts
+Go to the Node Red flow tab 'Weather alerts'.  
 
+Double-click on the node 'Get alerts for local county'. You'll see it contains the command  
+
+`curl -X GET "https://api.weather.gov/alerts/active/zone/WIZ068" -H  "accept: application/geo+json"`  
+
+We need to find the right zone for your county. Once again we use the web address we used above to get gridID, gridX, and gridY. For the Minneapolis airport this is  
+
+`https://api.weather.gov/points/44.8831,-93.2177`  
+
+This time we'll scroll all the way to the bottom of the screen and find a line labelled 'county:'  
+
+county:  https://api.weather.gov/zones/county/MNC053  
+
+In this case the county code is MNC053.  
+
+So back to the 'Get alerts for local county' node. Change the command to include your local county code, for this example  
+
+`curl -X GET "https://api.weather.gov/alerts/active/zone/MNC053" -H  "accept: application/geo+json"`  
+
+Click on 'Done' and 'Deploy'.  
+
+That's it! Your weather display should now be correct for your location.
