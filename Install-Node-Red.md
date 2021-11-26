@@ -7,9 +7,7 @@ First let's make sure we have the necessary tools installed. Open a terminal win
 Chances are these will already be installed and you'll get something that looks like this.  
 ![image](https://user-images.githubusercontent.com/28925186/142235767-0542b93a-c4fd-4c6a-add8-fbbaeb324c0b.png)  
 
-Now you can enter this command:  
-
-`bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`  
+Next go to [this site](https://nodered.org/docs/getting-started/raspberrypi) and follow the instructions to install Node Red.
 
 This should run the install process. It will ask if you want to proceed, and if you want to load the Pi-specific nodes. Answer 'y' to both questions.  
 
